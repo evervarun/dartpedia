@@ -27,9 +27,15 @@ dart run bin/cli.dart search <query>
 dart run bin/cli.dart get-article <title>
 ```
 
-## Running Tests
+Run the example from the `command_runner/` directory:
 
-Run tests for a package (for example, `wikipedia`):
+```sh
+cd command_runner
+dart run example/command_runner_example.dart
+dart test
+```
+
+Run tests from the `wikipedia/` directory:
 
 ```sh
 cd wikipedia
